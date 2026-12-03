@@ -81,7 +81,8 @@ for i in range(1,11):
 
 ## Output
 
-<img src="images/p01_output.png" width="482" alt="Output of Program 1">
+<img width="533" height="199" alt="image" src="https://github.com/user-attachments/assets/76302e47-ff04-4645-a24e-9d6f874816c2" />
+
 
 
 ## Flowgorithm
@@ -123,7 +124,8 @@ else:
 
 ## Output
 
-<img src="images/p02_output.png" width="302" alt="Output of Program 2">
+<img width="349" height="43" alt="image" src="https://github.com/user-attachments/assets/c0969ad5-548e-4374-bf42-11a8eb436bff" />
+
 
 
 ## Flowgorithm
@@ -158,7 +160,7 @@ print("Largest number =", largest)
 
 ## Output
 
-<img src="images/p03_output.png" width="240" alt="Output of Program 3">
+<img width="374" height="71" alt="image" src="https://github.com/user-attachments/assets/affc0286-5fbb-4ba5-9028-f66d2831642f" />
 
 
 ## Flowgorithm
@@ -197,7 +199,7 @@ else:
 
 ## Output
 
-<img src="images/p04_output.png" width="300" alt="Output of Program 4">
+<img width="320" height="48" alt="image" src="https://github.com/user-attachments/assets/0b877cd0-ed2a-4613-84a2-e7ac6afc8475" />
 
 
 ## Flowgorithm
@@ -228,7 +230,7 @@ for i in range(n):
 
 ## Output
 
-<img src="images/p05_output.png" width="317" alt="Output of Program 5">
+<img width="380" height="41" alt="image" src="https://github.com/user-attachments/assets/89221f57-77cd-4fb2-b651-f8f98088da30" />
 
 
 [⬆ Back to Index](#index)
@@ -262,7 +264,7 @@ for i in range(terms):
 
 ## Output
 
-<img src="images/p06_output.png" width="367" alt="Output of Program 6">
+<img width="371" height="59" alt="image" src="https://github.com/user-attachments/assets/fbe61c28-0d65-4213-bec6-6c8ad196c058" />
 
 
 [⬆ Back to Index](#index)
@@ -313,7 +315,7 @@ print("Factorial =", fact)
 
 ## Output
 
-<img src="images/p07_output.png" width="173" alt="Output of Program 7">
+<img width="170" height="40" alt="image" src="https://github.com/user-attachments/assets/e450de31-07a4-47a1-a393-c48e0883f05f" />
 
 
 ## Flowgorithm
@@ -322,10 +324,6 @@ print("Factorial =", fact)
 
 <img src="images/p07_flow_main.png" width="498" alt="Flowchart of Main function">
 
-
-### Factorial function
-
-<img src="images/p07_flow_factorial.png" width="295" alt="Flowchart of Factorial function">
 
 
 [⬆ Back to Index](#index)
@@ -355,7 +353,7 @@ print("The factorial of",number," is" ,result)
 
 ## Output
 
-<img src="images/p08_output.png" width="368" alt="Output of Program 8">
+<img width="353" height="41" alt="image" src="https://github.com/user-attachments/assets/994866c8-b293-4213-a679-fd980c4bb237" />
 
 
 [⬆ Back to Index](#index)
@@ -386,7 +384,7 @@ while i <= 5:
 
 ### Output
 
-<img src="images/p09_loops.png" width="208" alt="Output of loops">
+<img width="173" height="224" alt="image" src="https://github.com/user-attachments/assets/a5cefe6e-31b7-4f94-a9a1-53b0eeec4d6f" />
 
 
 ## 9.2 Decision Making
@@ -422,7 +420,7 @@ for i in range(1, 6):
 
 ### Output
 
-<img src="images/p09_decision.png" width="305" alt="Output of decision making">
+<img width="170" height="245" alt="image" src="https://github.com/user-attachments/assets/5cb01714-a6cd-4caf-9c26-a58934bd9650" />
 
 
 ## 9.3 Math Module
