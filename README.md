@@ -4,7 +4,7 @@
 
 ### School of Engineering and Technology
 
-<img src="https://github.com/user-attachments/assets/11e32514-7869-4f2d-afc9-b45171b58488" width="154" alt="Mody University logo">
+<img width="154" height="157" alt="Mody_University_logo" src="https://github.com/user-attachments/assets/11e32514-7869-4f2d-afc9-b45171b58488" />
 
 # DESIGN AND ANALYSIS OF ALGORITHMS LAB
 
@@ -79,12 +79,16 @@ for i in range(1,11):
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/5c168962-ea94-4f12-99ce-7be8cf9bc799" width="480" alt="Output of Program 1"></p>
+
+<img width="482" height="262" alt="Output of Program 1" src="https://github.com/user-attachments/assets/5c168962-ea94-4f12-99ce-7be8cf9bc799" />
+
 
 ## Flowgorithm
-<p align="center"><img src="https://github.com/user-attachments/assets/12508de9-6cfc-4e80-93ca-1bea8ded72b5" width="440" alt="Flowchart of Program 1"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="440" height="508" alt="Flowchart of Program 1" src="https://github.com/user-attachments/assets/12508de9-6cfc-4e80-93ca-1bea8ded72b5" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -117,12 +121,16 @@ else:
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/f84dae5c-3b86-4f84-9859-737bff6634a8" width="450" alt="Output of Program 2"></p>
+
+<img width="302" height="45" alt="Output of Program 2" src="https://github.com/user-attachments/assets/f84dae5c-3b86-4f84-9859-737bff6634a8" />
+
 
 ## Flowgorithm
-<p align="center"><img src="https://github.com/user-attachments/assets/e87e19da-a0e1-4276-ba66-d7b05dc28207" width="800" alt="Flowchart of Program 2"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="800" height="556" alt="Flowchart of Program 2" src="https://github.com/user-attachments/assets/e87e19da-a0e1-4276-ba66-d7b05dc28207" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -148,12 +156,16 @@ print("Largest number =", largest)
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/ee9a0f4d-e7a5-4b5c-a115-5c03ac5bb1d6" width="450" alt="Output of Program 3"></p>
+
+<img width="240" height="83" alt="Output of Program 3" src="https://github.com/user-attachments/assets/ee9a0f4d-e7a5-4b5c-a115-5c03ac5bb1d6" />
+
 
 ## Flowgorithm
-<p align="center"><img src="https://github.com/user-attachments/assets/9797624e-7bdd-4da5-8806-7340311420ee" width="700" alt="Flowchart of Program 3"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="700" height="603" alt="Flowchart of Program 3" src="https://github.com/user-attachments/assets/9797624e-7bdd-4da5-8806-7340311420ee" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -183,12 +195,16 @@ else:
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/6547e4e5-3e02-44e9-a823-dffb9758a2e2" width="450" alt="Output of Program 4"></p>
+
+<img width="300" height="73" alt="Output of Program 4" src="https://github.com/user-attachments/assets/6547e4e5-3e02-44e9-a823-dffb9758a2e2" />
+
 
 ## Flowgorithm
-<p align="center"><img src="https://github.com/user-attachments/assets/0140851f-1fea-49c1-90ed-14fb478e848a" width="400" alt="Flowchart of Program 4"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="400" height="569" alt="Flowchart of Program 4" src="https://github.com/user-attachments/assets/0140851f-1fea-49c1-90ed-14fb478e848a" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -210,9 +226,11 @@ for i in range(n):
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/b85eb4d7-134f-4896-8975-e7d0a9ec9ded" width="450" alt="Output of Program 5"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="317" height="62" alt="Output of Program 5" src="https://github.com/user-attachments/assets/b85eb4d7-134f-4896-8975-e7d0a9ec9ded" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -242,9 +260,11 @@ for i in range(terms):
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/dcfd2128-1025-4e5a-a453-c38a9b5d80e1" width="450" alt="Output of Program 6"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="367" height="97" alt="Output of Program 6" src="https://github.com/user-attachments/assets/dcfd2128-1025-4e5a-a453-c38a9b5d80e1" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -291,17 +311,23 @@ print("Factorial =", fact)
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/74e975a8-6d42-4194-b21c-fd79a831bf7b" width="450" alt="Output of Program 7"></p>
+
+<img width="173" height="49" alt="Output of Program 7" src="https://github.com/user-attachments/assets/74e975a8-6d42-4194-b21c-fd79a831bf7b" />
+
 
 ## Flowgorithm
 
 ### Main
-<p align="center"><img src="https://github.com/user-attachments/assets/e9137c91-161d-49b9-b249-cc0633653e6b" width="400" alt="Flowchart of Main function"></p>
+
+<img width="498" height="668" alt="Flowchart of Main function" src="https://github.com/user-attachments/assets/e9137c91-161d-49b9-b249-cc0633653e6b" />
+
 
 ### Factorial function
-<p align="center"><img src="https://github.com/user-attachments/assets/22089f0d-cc19-41a3-8f67-b2ef95eef859" width="300" alt="Flowchart of Factorial function"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="295" height="633" alt="Flowchart of Factorial function" src="https://github.com/user-attachments/assets/22089f0d-cc19-41a3-8f67-b2ef95eef859" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -327,9 +353,11 @@ print("The factorial of",number," is" ,result)
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/3e806384-c3e4-4fbe-b79e-e0df0ebd848e" width="450" alt="Output of Program 8"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="368" height="75" alt="Output of Program 8" src="https://github.com/user-attachments/assets/3e806384-c3e4-4fbe-b79e-e0df0ebd848e" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -356,7 +384,9 @@ while i <= 5:
 ```
 
 ### Output
-<p align="center"><img src="https://github.com/user-attachments/assets/5cc849c1-491e-4361-b81f-38fd385c4127" width="350" alt="Output of loops"></p>
+
+<img width="208" height="283" alt="Output of loops" src="https://github.com/user-attachments/assets/5cc849c1-491e-4361-b81f-38fd385c4127" />
+
 
 ## 9.2 Decision Making
 
@@ -390,7 +420,9 @@ for i in range(1, 6):
 ```
 
 ### Output
-<p align="center"><img src="https://github.com/user-attachments/assets/f48a5e8c-1c9b-42fe-956a-1cd433daf142" width="400" alt="Output of decision making"></p>
+
+<img width="305" height="310" alt="Output of decision making" src="https://github.com/user-attachments/assets/f48a5e8c-1c9b-42fe-956a-1cd433daf142" />
+
 
 ## 9.3 Math Module
 
@@ -417,9 +449,11 @@ print(math.fabs(-7))
 ```
 
 ### Output
-<p align="center"><img src="https://github.com/user-attachments/assets/4575fb55-7b1c-4fc4-8d9a-9ce4a54e21a7" width="400" alt="Output of math module"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="320" height="300" alt="Output of math module" src="https://github.com/user-attachments/assets/4575fb55-7b1c-4fc4-8d9a-9ce4a54e21a7" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -442,7 +476,9 @@ plt.ylabel("Y-axis")
 plt.title("Simple Line Graph")
 plt.show()
 ```
-<p align="center"><img src="https://github.com/user-attachments/assets/e5536535-6d6c-4218-a5d5-81b2c2409f63" width="600" alt="Line chart"></p>
+
+<img width="732" height="587" alt="Line chart" src="https://github.com/user-attachments/assets/e5536535-6d6c-4218-a5d5-81b2c2409f63" />
+
 
 ## 10.2 Bar Chart
 ```python
@@ -458,7 +494,9 @@ plt.ylabel("Y-axis")
 plt.title("Bar Graph")
 plt.show()
 ```
-<p align="center"><img src="https://github.com/user-attachments/assets/43b8a34f-e3d0-42ab-9619-b9bd8652eadd" width="600" alt="Bar chart"></p>
+
+<img width="772" height="592" alt="Bar chart" src="https://github.com/user-attachments/assets/43b8a34f-e3d0-42ab-9619-b9bd8652eadd" />
+
 
 ## 10.3 Scatter Chart
 ```python
@@ -474,7 +512,9 @@ plt.ylabel("Y-axis")
 plt.title("Scatter Graph")
 plt.show()
 ```
-<p align="center"><img src="https://github.com/user-attachments/assets/0e920b96-68be-4452-b744-015bc2ccf157" width="600" alt="Scatter chart"></p>
+
+<img width="752" height="603" alt="Scatter chart" src="https://github.com/user-attachments/assets/0e920b96-68be-4452-b744-015bc2ccf157" />
+
 
 ## 10.4 Histogram
 ```python
@@ -490,7 +530,9 @@ plt.title("Simple Histogram")
 
 plt.show()
 ```
-<p align="center"><img src="https://github.com/user-attachments/assets/6b11b63b-f474-4360-a445-90a0aa8f6fd7" width="600" alt="Histogram"></p>
+
+<img width="772" height="587" alt="Histogram" src="https://github.com/user-attachments/assets/6b11b63b-f474-4360-a445-90a0aa8f6fd7" />
+
 
 ## 10.5 Pie Chart
 ```python
@@ -504,9 +546,11 @@ plt.pie(x, labels=labels, autopct='%1.1f%%')
 plt.title("Simple Pie Chart")
 plt.show()
 ```
-<p align="center"><img src="https://github.com/user-attachments/assets/bfdf3d3c-f8f3-4fba-a17e-ebf16dc5215f" width="600" alt="Pie chart"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="773" height="593" alt="Pie chart" src="https://github.com/user-attachments/assets/bfdf3d3c-f8f3-4fba-a17e-ebf16dc5215f" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -545,9 +589,11 @@ print("O(n!) - Factorial:", math.factorial(n))
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/d65746ad-1eca-45d7-ad1a-49da748976ca" width="450" alt="Output of Program 11"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="395" height="172" alt="Output of Program 11" src="https://github.com/user-attachments/assets/d65746ad-1eca-45d7-ad1a-49da748976ca" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -587,9 +633,11 @@ plt.show()
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/8f2829d8-897d-4070-8a50-126b3389b04a" width="600" alt="Complexity comparison graph"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="635" height="552" alt="Complexity comparison graph" src="https://github.com/user-attachments/assets/8f2829d8-897d-4070-8a50-126b3389b04a" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -642,12 +690,16 @@ print("Index position", result)
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/920d335f-db81-46ee-8db7-3cb2d519e249" width="520" alt="Output of linear search"></p>
+
+<img width="537" height="182" alt="Output of linear search" src="https://github.com/user-attachments/assets/920d335f-db81-46ee-8db7-3cb2d519e249" />
+
 
 ## Flowgorithm
-<p align="center"><img src="https://github.com/user-attachments/assets/6f91a33e-4d8b-428b-8d2f-38f75955ba70" width="400" alt="Flowchart of linear search"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="400" height="619" alt="Flowchart of linear search" src="https://github.com/user-attachments/assets/6f91a33e-4d8b-428b-8d2f-38f75955ba70" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -722,12 +774,16 @@ print("Index position", result)
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/f262f4fd-52f1-4ac3-bea8-f3ea6bfd3e7e" width="560" alt="Output of binary search"></p>
+
+<img width="560" height="196" alt="Output of binary search" src="https://github.com/user-attachments/assets/f262f4fd-52f1-4ac3-bea8-f3ea6bfd3e7e" />
+
 
 ## Flowgorithm
-<p align="center"><img src="https://github.com/user-attachments/assets/f10307e7-097a-4847-843e-50d0ee712b49" width="400" alt="Flowchart of binary search"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="400" height="661" alt="Flowchart of binary search" src="https://github.com/user-attachments/assets/f10307e7-097a-4847-843e-50d0ee712b49" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -763,9 +819,11 @@ print("Sorted list (Insertion Sort):", numbers)
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/4db55c83-b740-4f4c-8071-54d42a57b244" width="578" alt="Output of insertion sort"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="578" height="191" alt="Output of insertion sort" src="https://github.com/user-attachments/assets/4db55c83-b740-4f4c-8071-54d42a57b244" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -820,9 +878,11 @@ print("Sorted list (Merge Sort):", numbers)
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/8c71a8ec-b465-4f65-b51f-ccc3877d5a73" width="587" alt="Output of merge sort"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="587" height="165" alt="Output of merge sort" src="https://github.com/user-attachments/assets/8c71a8ec-b465-4f65-b51f-ccc3877d5a73" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -859,9 +919,11 @@ print("Sorted list (Quick Sort):", sorted_numbers)
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/51c89e30-594d-4c37-8343-46731034a5bd" width="512" alt="Output of quick sort"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="512" height="167" alt="Output of quick sort" src="https://github.com/user-attachments/assets/51c89e30-594d-4c37-8343-46731034a5bd" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -893,9 +955,11 @@ print("Sorted list (Bubble Sort):", numbers)
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/c490f336-3dae-444e-a9fd-b42014de9b81" width="561" alt="Output of bubble sort"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="561" height="190" alt="Output of bubble sort" src="https://github.com/user-attachments/assets/c490f336-3dae-444e-a9fd-b42014de9b81" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -930,9 +994,11 @@ print("Sorted list (Selection Sort):", numbers)
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/2a8bc5f1-6f50-4bb6-a86a-301a1c16d94a" width="596" alt="Output of selection sort"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="596" height="210" alt="Output of selection sort" src="https://github.com/user-attachments/assets/2a8bc5f1-6f50-4bb6-a86a-301a1c16d94a" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -941,7 +1007,9 @@ print("Sorted list (Selection Sort):", numbers)
 ## Objective
 To write a Python program to depict the graph given below using classes and objects.
 
-<p align="center"><img src="https://github.com/user-attachments/assets/87cf3180-b50e-4d54-ab04-a56bbc398032" width="700" alt="Graph diagram for Program 20"></p>
+
+<img width="700" height="231" alt="Graph diagram for Program 20" src="https://github.com/user-attachments/assets/87cf3180-b50e-4d54-ab04-a56bbc398032" />
+
 
 ## Program
 ```python
@@ -993,9 +1061,11 @@ graph.print_graph()
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/5651fa1a-b668-4086-a880-0e73e08e937f" width="320" alt="Output of Program 20"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="205" height="174" alt="Output of Program 20" src="https://github.com/user-attachments/assets/5651fa1a-b668-4086-a880-0e73e08e937f" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -1004,7 +1074,9 @@ graph.print_graph()
 ## Objective
 To write a Python program to depict the graph given below using classes and objects.
 
-<p align="center"><img src="https://github.com/user-attachments/assets/a2e23372-020a-4a93-abad-f87629cde568" width="700" alt="Graph diagram for Program 21"></p>
+
+<img width="700" height="277" alt="Graph diagram for Program 21" src="https://github.com/user-attachments/assets/a2e23372-020a-4a93-abad-f87629cde568" />
+
 
 ## Program
 ```python
@@ -1060,9 +1132,11 @@ graph.print_graph()
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/0b1bea40-e334-468e-b875-5d9aa36b66f0" width="320" alt="Output of Program 21"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="239" height="184" alt="Output of Program 21" src="https://github.com/user-attachments/assets/0b1bea40-e334-468e-b875-5d9aa36b66f0" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -1142,9 +1216,11 @@ print()
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/fc469f2c-9d4d-4eb3-bba1-d69ea984dde5" width="320" alt="Output of BFS"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="230" height="182" alt="Output of BFS" src="https://github.com/user-attachments/assets/fc469f2c-9d4d-4eb3-bba1-d69ea984dde5" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -1218,9 +1294,11 @@ print()
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/c29dac71-aea2-48fb-a075-8a5111ff0b3e" width="320" alt="Output of DFS"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="216" height="195" alt="Output of DFS" src="https://github.com/user-attachments/assets/c29dac71-aea2-48fb-a075-8a5111ff0b3e" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -1273,9 +1351,11 @@ graph.print_graph()
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/78dbf4f6-c3b2-44d7-9b32-b677a33a74fe" width="300" alt="Output of directed graph"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="152" height="105" alt="Output of directed graph" src="https://github.com/user-attachments/assets/78dbf4f6-c3b2-44d7-9b32-b677a33a74fe" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -1333,9 +1413,11 @@ graph.print_graph()
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/44ebfd33-1ef0-40be-9194-458a393bfa56" width="320" alt="Output of weighted graph"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="265" height="140" alt="Output of weighted graph" src="https://github.com/user-attachments/assets/44ebfd33-1ef0-40be-9194-458a393bfa56" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -1388,9 +1470,11 @@ graph.print_graph()
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/e49c821f-743c-4807-88f2-2e6856f36d15" width="300" alt="Output of undirected graph"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="188" height="112" alt="Output of undirected graph" src="https://github.com/user-attachments/assets/e49c821f-743c-4807-88f2-2e6856f36d15" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -1443,9 +1527,11 @@ graph.print_graph()
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/a79c3647-2b1e-498f-b405-2322549f2698" width="450" alt="Output of weighted directed graph"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="418" height="112" alt="Output of weighted directed graph" src="https://github.com/user-attachments/assets/a79c3647-2b1e-498f-b405-2322549f2698" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -1499,9 +1585,11 @@ graph.print_graph()
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/09660f42-3e0b-4cd5-ab5d-f62f21cea85e" width="450" alt="Output of weighted undirected graph"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="448" height="112" alt="Output of weighted undirected graph" src="https://github.com/user-attachments/assets/09660f42-3e0b-4cd5-ab5d-f62f21cea85e" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -1604,9 +1692,11 @@ for node, dist in distance.items():
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/2d2d6ffd-458a-4c1e-9a1a-8d491e4248b8" width="300" alt="Output of Dijkstra"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="155" height="122" alt="Output of Dijkstra" src="https://github.com/user-attachments/assets/2d2d6ffd-458a-4c1e-9a1a-8d491e4248b8" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -1712,9 +1802,11 @@ if distance is not None:
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/79360a11-f743-4c4c-8c91-35c61bc024eb" width="400" alt="Output of Bellman-Ford"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="370" height="236" alt="Output of Bellman-Ford" src="https://github.com/user-attachments/assets/79360a11-f743-4c4c-8c91-35c61bc024eb" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -1741,9 +1833,11 @@ print("Execution Time:", end - start, "seconds")
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/ce55bcfd-e39a-4ce6-8360-928c486045fb" width="520" alt="Output of execution time"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="520" height="51" alt="Output of execution time" src="https://github.com/user-attachments/assets/ce55bcfd-e39a-4ce6-8360-928c486045fb" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
@@ -1772,9 +1866,11 @@ tracemalloc.stop()
 ```
 
 ## Output
-<p align="center"><img src="https://github.com/user-attachments/assets/cd34c261-fb6e-4b3a-8cda-5ad363d3366c" width="450" alt="Output of memory usage"></p>
 
-<p align="right"><a href="#index">⬆ Back to Index</a></p>
+<img width="410" height="65" alt="Output of memory usage" src="https://github.com/user-attachments/assets/cd34c261-fb6e-4b3a-8cda-5ad363d3366c" />
+
+
+[⬆ Back to Index](#index)
 
 ---
 
