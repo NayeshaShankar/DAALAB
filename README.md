@@ -4,7 +4,7 @@
 
 ### School of Engineering and Technology
 
-<img src="images/logo.png" width="154" alt="Mody_University_logo">
+<img width="206" height="114" alt="image" src="https://github.com/user-attachments/assets/b4432e02-7a28-4c0d-a39d-bcdd54b1f768" />
 
 # DESIGN AND ANALYSIS OF ALGORITHMS LAB
 
